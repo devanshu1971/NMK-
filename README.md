@@ -6,7 +6,7 @@ A static HTML/CSS demo page, styled after the layout of nmkelectronics.com, used
 - `index.html` – page and the chat widget loader
 - `style.css` – styles
 
-Not the official NMK website. Images are CSS placeholders.
+Not the official NMK website. Photos are free stock images from [Unsplash](https://unsplash.com) (Unsplash License), loaded from images.unsplash.com.
 
 ## Chat widget
 
