@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact us – NMK Electronics Demo</title>
+<meta name="description" content="Demo page for testing the NMK Assistant web chat. Not the official NMK website.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-banner">Demo page for testing the NMK Assistant chat – not the official NMK website</div>
+
+<header class="header">
+  <div class="container header-top">
+    <a href="index.html" class="logo"><span class="logo-mark">N</span>nmk</a>
+    <form class="search" onsubmit="return false">
+      <input type="search" placeholder="Search by keyword, product code etc..." aria-label="Search">
+      <button type="submit" aria-label="Search">&#9906;</button>
+    </form>
+    <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=U2mfQu1IvkGVfcrLoNO3B5PNgjJNpbBFpOlapNHKqdRUN1YzS0VCUUZSUVFITEJMQ01UQlE2SDcwMC4u" target="_blank" rel="noopener" class="btn btn-teal btn-sm enquiry-btn">Queries</a>
+    <a href="index.html#contact" class="btn btn-primary btn-sm">Request a Trade Account</a>
+    <a href="#" class="login"><span class="login-icon">&#9787;</span>LOGIN</a>
+  </div>
+  <nav class="container nav">
+    <a href="#">&#9776; Product &#9662;</a>
+    <a href="#">Discover &#9662;</a>
+    <a href="index.html#solutions">Solutions &#9662;</a>
+    <a href="#">Support &#9662;</a>
+    <a href="index.html#news">News &#9662;</a>
+    <a href="#">Academy</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="contact-page">
+  <div class="container contact-wrap">
+    <div class="contact-intro">
+      <h1>Contact us</h1>
+      <p>Tell us how we can help. Our team will get back to you shortly.</p>
+      <p class="contact-note">We will use your details only to reply to your query.</p>
+    </div>
+    <form id="contactForm" class="contact-form" novalidate>
+      <div class="row-2">
+        <label>First name *<input id="firstName" name="firstName" required maxlength="80" autocomplete="given-name"></label>
+        <label>Last name *<input id="lastName" name="lastName" required maxlength="80" autocomplete="family-name"></label>
+      </div>
+      <label>Email *<input id="email" name="email" type="email" required maxlength="120" autocomplete="email"></label>
+      <label>Mobile number (with country code) *<input id="mobile" name="mobile" type="tel" required maxlength="20" placeholder="+971 50 123 4567" pattern="^\+?[0-9 ()-]{7,20}$" autocomplete="tel"></label>
+      <label>Your query *<textarea id="query" name="query" rows="5" required maxlength="2000"></textarea></label>
+      <input type="hidden" id="fullName">
+      <button type="submit" class="btn btn-primary">Send</button>
+      <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="container">
+    <a href="contact.html" class="get-in-touch">
+      <span><small>Let's Get Connected Contact Us</small><strong>Get in Touch &amp; Book a Tour</strong></span>
+      <span class="circle">&nearr;</span>
+    </a>
+    <div class="footer-cols">
+      <div>
+        <a href="#" class="logo"><span class="logo-mark">N</span>nmk</a>
+        <p>NMK Electronics, a Midwich Group company, is a leading technology distributor and solutions partner in the Middle East.</p>
+        <a href="contact.html" class="btn btn-teal btn-sm">Contact us</a>
+      </div>
+      <div><h5>About Us</h5><a href="#">About NMK &rsaquo;</a><a href="#">Join Our Team &rsaquo;</a><a href="#">NMK Beyond &rsaquo;</a></div>
+      <div><h5>Quick Links</h5><a href="#">Discover Our Brands &rsaquo;</a><a href="#">Academy &rsaquo;</a><a href="#">My Account FAQs &rsaquo;</a></div>
+      <div><h5>Important Links</h5><a href="#">News &amp; Events &rsaquo;</a><a href="contact.html">Contact Us &rsaquo;</a><a href="#">Raise a Ticket &rsaquo;</a></div>
+    </div>
+    <div class="footer-bottom">
+      <nav>
+        <a href="#">Website T&amp;Cs</a><a href="#">Privacy Policy</a><a href="#">Sales T&amp;Cs</a><a href="#">Software Sales T&amp;Cs</a>
+        <a href="#">Delivery T&amp;Cs</a><a href="#">Trade Credit Facilities</a><a href="#">Data Protection</a><a href="#">Personal Data</a>
+      </nav>
+    </div>
+  </div>
+  <a href="#" class="to-top" aria-label="Back to top">&uarr;</a>
+</footer>
+
+<!-- NMK Assistant web chat (Creatio.ai Studio). Same deploymentId as the Creatio widget. -->
+<script
+  src="https://omnichannel-messaging.creatio.com/assets-react/loader.js?deploymentId=d410a32a-37ab-4f0b-8fc0-25a8404ca5b6"
+  data-channel-id="d410a32a-37ab-4f0b-8fc0-25a8404ca5b6"
+  data-api-base-url="https://omnichannel-messaging.creatio.com"
+  data-feature-files="false"
+  async></script>
+<!-- Creatio web form scripts (standard snippet from Landing pages and web forms) -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+<script src="https://webtracking-v01.creatio.com/JS/track-cookies.js"></script>
+<script src="https://webtracking-v01.creatio.com/JS/create-object.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
