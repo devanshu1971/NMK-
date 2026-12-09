@@ -154,3 +154,5 @@ a { color: inherit; text-decoration: none; }
 .form-msg.ok { color: var(--teal); }
 .form-msg.err { color: #ff8a8a; }
 @media (max-width: 760px) { .contact-wrap, .contact-form .row-2 { grid-template-columns: 1fr; } }
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: #8a9099; }
+.ms-form-btn { display: inline-block; margin-top: 22px; padding: 10px 22px; font-size: 14px; }
